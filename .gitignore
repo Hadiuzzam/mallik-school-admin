@@ -1,0 +1,15 @@
+node_modules/
+dist/
+*.log
+
+*.cjs
+*.backup*
+*-backup
+*-backup*
+*.before-*
+
+.env
+.env.*
+*.env*
+
+mallik-school-content-before-firebase-switch.json
